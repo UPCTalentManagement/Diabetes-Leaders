@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Anti-Diabetes Crossword Leaderboard</title>
+    <link rel="stylesheet" href="leaderboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Live Leaderboard 🏆</h1>
+            <p>Results from the Anti-Diabetes Crossword Challenge.</p>
+        </header>
+        
+        <div id="analytics-cards" class="analytics-container">
+            <div class="card">
+                <h3>Top Score</h3>
+                <p id="top-score">--</p>
+            </div>
+            <!-- <div class="card">
+                <h3>Fastest Time</h3>
+                <p id="fastest-time">--</p>
+            </div> -->
+            <div class="card">
+                <h3>Total Points Scored</h3>
+                <p id="total-points">--</p>
+            </div>
+        </div>
+
+        <main class="leaderboard-container">
+            <h2>Group Rankings</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Group</th>
+                        <th>Score</th>
+                        <!-- <th>Completion Time</th> -->
+                    </tr>
+                </thead>
+                <tbody id="leaderboard-body">
+                    </tbody>
+            </table>
+            <div class="last-updated">Last updated: <span id="last-updated-time">never</span></div>
+        </main>
+
+        <div class="chart-container">
+            <h2>Score Overview</h2>
+            <canvas id="scoreChart"></canvas>
+        </div>
+    </div>
+    
+    <script src="leaderboard.js"></script>
+</body>
+</html>
